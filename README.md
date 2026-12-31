@@ -27,6 +27,4 @@ Select your particles in Studio and turn them into a Skill Builder code.
 - Combos are only the animation. Add your own movement, hitboxes and effects.
 - JJS has no particle rotation, so rotated emitters snap to the nearest side.
 
-The README has the full tutorials and the Claude setup.
-
 Fan-made tools, not affiliated with Jujutsu Shenanigans, Roblox or Anthropic.
