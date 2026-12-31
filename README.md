@@ -1,4 +1,4 @@
-# JJS-skillbuilder-tools
+# JJS Skillbuild tools
 
 Two free tools for making movesets in the Jujutsu Shenanigans Skill Builder. Use one or both.
 
